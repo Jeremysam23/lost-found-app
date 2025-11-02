@@ -1,0 +1,26 @@
+# Root-level Git Ignore for MERN Project
+
+# Ignore environment variables
+backend/.env
+
+# Ignore Node dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Ignore build files
+frontend/build/
+backend/build/
+
+# Ignore logs and debug files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS-specific files
+.DS_Store
+
+# Editor settings
+.vscode/
+.idea/

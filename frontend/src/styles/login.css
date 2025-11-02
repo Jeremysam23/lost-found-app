@@ -1,0 +1,88 @@
+/* === LOGIN PAGE DARK STYLE === */
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Poppins", sans-serif;
+}
+
+.login-container {
+    background: rgba(30, 30, 30, 0.9);
+    padding: 40px 35px;
+    border-radius: 16px;
+    width: 380px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+    color: #fff;
+    animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 700;
+    color: #66d9ff;
+}
+
+.login-input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    background: #1b1b1b;
+    color: #fff;
+    font-size: 15px;
+    transition: border-color 0.2s;
+}
+
+.login-input:focus {
+    border-color: #66d9ff;
+    outline: none;
+    box-shadow: 0 0 5px #66d9ff;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #007bff, #6610f2);
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: linear-gradient(90deg, #6610f2, #007bff);
+}
+
+.login-footer {
+    text-align: center;
+    margin-top: 15px;
+    color: #bbb;
+}
+
+.login-footer a {
+    color: #66d9ff;
+    text-decoration: none;
+}
+
+.login-footer a:hover {
+    text-decoration: underline;
+}

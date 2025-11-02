@@ -1,0 +1,104 @@
+/* 🌑 Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🌍 Base Layout */
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  background-color: #0f172a !important;
+  /* Deep navy base */
+  color: #f1f5f9;
+  /* Soft white text */
+  overflow-x: hidden;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    'Oxygen', 'Ubuntu', 'Cantarell', 'Open Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* 🔠 Headings */
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: #e2e8f0;
+  font-weight: 600;
+}
+
+/* 🧩 Buttons */
+button {
+  background-color: #2563eb;
+  /* Blue accent */
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #1e40af;
+  /* Darker blue hover */
+  transform: scale(1.02);
+}
+
+/* 🔗 Links */
+a {
+  color: #60a5fa;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #93c5fd;
+}
+
+/* 🧱 Cards or Containers */
+.card,
+.container {
+  background-color: #1e293b;
+  /* Slightly lighter than body */
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* 🧘 Inputs */
+input,
+textarea {
+  background-color: #1e293b;
+  color: #f8fafc;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 10px;
+  width: 100%;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #3b82f6;
+}
+
+/* 🖋 Code blocks */
+code {
+  font-family: 'Source Code Pro', Menlo, Monaco, Consolas, 'Courier New', monospace;
+  color: #e2e8f0;
+}
